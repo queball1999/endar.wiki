@@ -1,4 +1,4 @@
-### **Setup Dev Environment**
+### **Setup Developer Environment**
 
 This guide outlines how to set up your local development environment for Endar. Please report any issues you may experience during the setup process.
 
