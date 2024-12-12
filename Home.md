@@ -11,7 +11,7 @@ Endar is designed to be easy to use and scalable, making it perfect for small to
 
 ### Getting Started
 
-Ready to get started with Endar? Check out our [Getting Started]() page for a step-by-step guide on how to install and configure Endar.
+Ready to get started with Endar? Check out our [Getting Started](https://github.com/queball1999/endar/wiki/Getting-Started) page for a step-by-step guide on how to install and configure Endar.
 
 ### Documentation
 
