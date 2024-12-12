@@ -15,7 +15,7 @@ Ready to get started with Endar? Check out our [Getting Started]() page for a st
 
 ### Documentation
 
-[Developer Guide](): Learn how to extend and customize Endar.
+[Developer Guide](https://github.com/queball1999/endar/wiki/Developer-Guide-Home): Learn how to extend and customize Endar.
 
 ### Community
 
@@ -29,4 +29,4 @@ Ready to get started with Endar? Check out our [Getting Started]() page for a st
 
 ### Contribute
 
-Endar is an open-source project, and we welcome contributions from the community. If you're interested in contributing, check out our [Developer Guide]() page for more information.
+Endar is an open-source project, and we welcome contributions from the community. If you're interested in contributing, check out our [Developer Guide](https://github.com/queball1999/endar/wiki/Developer-Guide-Home) page for more information.
