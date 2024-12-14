@@ -19,7 +19,7 @@ Ready to get started with Endar? Check out our [Getting Started](https://github.
 
 ### Community
 
-* [Discord](https://discord.gg/ZXAsScpe): Join our discord community forum to ask questions and get help from other users.
+* [Discord](https://discord.gg/TkSKvCk6rf): Join our discord community forum to ask questions and get help from other users.
 * [GitHub](https://github.com/queball1999/endar): Contribute to the Endar project on GitHub.
 
 ### Resources
