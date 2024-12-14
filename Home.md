@@ -24,7 +24,7 @@ Ready to get started with Endar? Check out our [Getting Started](https://github.
 
 ### Resources
 
-* [Relases](https://github.com/queball1999/endar/releases): See what's new in the latest version of Endar.
+* [Releases](https://github.com/queball1999/endar/releases): See what's new in the latest version of Endar.
 * [Roadmap](https://github.com/queball1999/endar/projects?query=is%3Aopen): See what's coming up in future versions of Endar.
 
 ### Contribute
