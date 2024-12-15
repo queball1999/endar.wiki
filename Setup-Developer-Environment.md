@@ -74,15 +74,22 @@ DEFAULT_EMAIL=admin@example.com
 DEFAULT_PASSWORD=test_admin
 WTF_CSRF_ENABLED=False
 ```
+##### **Step5: Build Docker Image**
 
-##### **Step 5: Start Docker Containers**
+You will likely need to build the endar_server image locally as we are not ready to release image on docker hub. To do so, run the following command:
+
+```
+docker build --tag endar_server .
+```
+
+##### **Step 6: Start Docker Containers**
 
 **Production**
 
 Use the `docker-compose` command to spin up the production environment:
 
 ```
-docker-compose -f docker-compose.yml up -d --build
+docker-compose --env-file .env.prod -f docker-compose.yml up -d
 ```
 
 **Development**
@@ -90,7 +97,7 @@ docker-compose -f docker-compose.yml up -d --build
 Use the `docker-compose` command to spin up the development environment:
 
 ```
-docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build
+docker-compose --env-file .env.dev -f docker-compose.yml -f docker-compose.dev.yml up -d
 ```
 
 **Testing**
@@ -98,12 +105,12 @@ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build
 Use the `docker-compose` command to spin up the testing environment:
 
 ```
-docker-compose -f docker-compose.yml -f docker-compose.test.yml up -d --build
+docker-compose --env-file .env.test -f docker-compose.yml -f docker-compose.test.yml up -d
 ```
 
 \*The `--build` flag ensures the Docker image is rebuilt if there are changes to the `Dockerfile`. You do not need to run `docker build` separately unless debugging or inspecting the image.
 
-##### **Step 6: Initialize Database**
+##### **Step 7: Initialize Database**
 
 Based on your requirements, run the following command to initialize the database.
 
@@ -125,7 +132,7 @@ docker-compose -f docker-compose.yml -f docker-compose.dev.yml exec endar_server
 docker-compose -f docker-compose.yml -f docker-compose.test.yml exec endar_server python manage.py init_db
 ```
 
-##### **Step 7: Access the Web Interface**
+##### **Step 8: Access the Web Interface**
 
 Open a web browser and navigate to:
 
@@ -134,6 +141,14 @@ http://localhost:5000
 ```
 
 #### **Other Helpful Docker-Compose Commands**
+
+#### **Output Docker-Compose Config**
+
+Use this command to view the final configuration that Docker Compose uses after merging multiple .yml files. It is particularly useful for diagnosing issues with file merges or validating the resulting configuration.
+
+```
+docker-compose -f docker-compose.yml -f docker-compose.dev.yml config
+```
 
 ##### **Stop a Container**
 
