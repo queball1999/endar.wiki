@@ -9,6 +9,8 @@ This guide outlines how to set up your local development environment for Endar. 
 - Docker Compose
 - Git
 
+⚠️ Notice: Endar is currently only supported on Debian and Ubuntu. Support for other operating systems may be added in future releases.
+
 ##### **Step 1: Clone the Repository**
 
 ```bash
