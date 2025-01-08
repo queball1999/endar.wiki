@@ -2,6 +2,15 @@
 
 Welcome to Endar! This guide will help you quickly set up the server, deploy agents, and create your first compliance policy. Note that these instructions are for a quick start and are not suitable for production deployments. For production use, we highly recommend configuring a load balancer with TLS in front of the Endar server.
 
+##### **Prerequisites**
+
+- Python 3.8+
+- Docker
+- Docker Compose
+- Git
+
+⚠️ Notice: Endar is currently only supported on Debian and Ubuntu. Support for other operating systems may be added in future releases.
+
 ---
 
 ## Setting Up the Server with Docker
