@@ -22,11 +22,12 @@ Follow these steps to set up the Endar server:
    export SETUP_DB=yes;docker-compose up -d
    ```
 
-The server should be running on `http://<your-ip>:5000`  
-The default email/password is `admin@example.com:admin`
+The server should be running on `http://<your-ip>` or `http://localhost`
+ 
+The default email/password is `admin@example.com / admin`
 
 ##### Setting up the agents
-You can download the exe from the [releases page here](https://github.com/queball1999/endar/releases). The agents (Windows, Linux, MacOS) connect to the server. Before you deploy the agents, you need the registration token and the server address. The registration token can be found in the Endar server at this URL `http://<your-ip>:5000/settings`
+You can download the exe from the [releases page here](https://github.com/queball1999/endar/releases). The agents (Windows, Linux, MacOS) connect to the server. Before you deploy the agents, you need the registration token and the server address. The registration token can be found in the Endar server at this URL `http://<your-ip>/settings`
 
 ###### Deploy Windows agent
 ```
@@ -36,12 +37,12 @@ You can download the exe from the [releases page here](https://github.com/quebal
 ###### Deploy Linux agent
 ```
 # may have to run chmod +x endar.exe
-./endar.exe --key <registration-token> --server http://<your-ip>:5000
+./endar.exe --key <registration-token> --server http://<your-ip>
 ```
 
 ###### Deploy MacOS agent
 ```
-./endar.exe --key <registration-token> --server http://<your-ip>:5000
+./endar.exe --key <registration-token> --server http://<your-ip>
 ```
 
 ### Creating your first policy
